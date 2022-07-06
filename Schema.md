@@ -1,27 +1,3 @@
-```mermaid
-    equine {
-        int id
-        text name
-        int breed_id
-    }
-
-    breed {
-        int id
-        text name
-    }
-
-    equine }|--|| breed : "is"
-
-    class_entry }|--|| equine : "shown"
-```
-
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
 
 ```mermaid
 erDiagram
